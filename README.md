@@ -15,10 +15,14 @@ There are no dependencies, and it runs in Node and in the browser.
 
 | Calculator | Function | Based on |
 |---|---|---|
-| Pipe weight, volume and surface area | `pipeWeight` | ASME B36.10M / B36.19M dimensions |
-| Sling capacity (wire rope, grade 8 chain, webbing; all hitches) | `slingCapacity` | EN 12385-4, EN 13414-1, EN 818-4, EN 1492 |
-
-More are planned: shackle and eyebolt, lifting lug, tandem lift, centre of gravity, steel weight and hydrotest pressure. See [the roadmap](#roadmap).
+| Sling capacity (wire rope, grade 8 chain, webbing; all hitches) | [`slingCapacity`](docs/sling-capacity.md) | EN 12385-4, EN 13414-1, EN 818-4, EN 1492 |
+| Shackle size and eyebolt angle check | [`shackleEyebolt`](docs/shackle-eyebolt.md) | Manufacturer guidance, ASME B30.26 practice |
+| Lifting lug (pad-eye), preliminary | [`liftingLug`](docs/lifting-lug.md) | ASD allowables, AISC 360 / ASME BTH-1 style |
+| Tandem lift load share | [`tandemLift`](docs/tandem-lift.md) | Statics, common critical-lift practice |
+| Centre of gravity and lift-point split | [`centreOfGravity`](docs/centre-of-gravity.md) | Statics |
+| Pipe weight, volume and surface area | [`pipeWeight`](docs/pipe-weight.md) | ASME B36.10M / B36.19M dimensions |
+| Steel plate, bar and section weight | [`steelWeight`](docs/steel-weight.md) | Geometry and density |
+| Hydrotest and pneumatic test pressure | [`hydrotestPressure`](docs/hydrotest-pressure.md) | ASME B31.3 para. 345.4.2 / 345.5.4 |
 
 ## Install
 
@@ -58,7 +62,7 @@ Found a number that disagrees with a standard or a certificate? Please [open an 
 
 ## Roadmap
 
-- **v0.1:** pipe weight, sling capacity, shackle and eyebolt, lifting lug, tandem lift, centre of gravity, steel weight, hydrotest pressure.
+- **v0.1:** the eight calculators above.
 - **Web app:** a free, offline-capable page for using the calculators on site.
 - **Later:** crane wind speed, pulling force, weld consumables, paint quantity, inch-dia, and a WordPress plugin.
 
