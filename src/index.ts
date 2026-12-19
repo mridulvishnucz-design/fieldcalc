@@ -22,3 +22,14 @@ export {
 } from './data/rigging.ts';
 export { steelWeight, sectionArea, type SteelWeightInput, type SteelWeightValues, type SteelShape } from './calculators/steel-weight.ts';
 export { hydrotestPressure, type HydrotestInput, type HydrotestValues } from './calculators/hydrotest-pressure.ts';
+export {
+  shackleEyebolt,
+  SHACKLE_WLL_STEPS_T,
+  SHACKLE_SIDE_LOAD_FACTOR,
+  EYEBOLT_ANGLE_FACTOR,
+  type ShackleEyeboltInput,
+  type ShackleEyeboltValues,
+  type SideLoadAngle,
+  type EyeboltAngle,
+} from './calculators/shackle-eyebolt.ts';
+export { centreOfGravity, type CentreOfGravityInput, type CentreOfGravityValues, type CogItem } from './calculators/centre-of-gravity.ts';
