@@ -20,3 +20,5 @@ export {
   type WireRopeConstruction,
   type Termination,
 } from './data/rigging.ts';
+export { steelWeight, sectionArea, type SteelWeightInput, type SteelWeightValues, type SteelShape } from './calculators/steel-weight.ts';
+export { hydrotestPressure, type HydrotestInput, type HydrotestValues } from './calculators/hydrotest-pressure.ts';
