@@ -1,0 +1,81 @@
+# fieldcalc
+
+Tested, source-cited calculators for lifting, rigging and piping work.
+
+Every calculator is a plain function. It takes inputs with units in their names, and returns three things:
+- the numbers;
+- the step-by-step working that produced them;
+- warnings a competent person should read.
+
+There are no dependencies, and it runs in Node and in the browser.
+
+> **Safety notice.** fieldcalc helps you plan and check. It does not approve a lift or a design. Results must be checked by a competent person against the equipment's certificates, the manufacturer's data and the standards that apply to your site. The marked WLL on any lifting accessory always governs.
+
+## Calculators
+
+| Calculator | Function | Based on |
+|---|---|---|
+| Pipe weight, volume and surface area | `pipeWeight` | ASME B36.10M / B36.19M dimensions |
+| Sling capacity (wire rope, grade 8 chain, webbing; all hitches) | `slingCapacity` | EN 12385-4, EN 13414-1, EN 818-4, EN 1492 |
+
+More are planned: shackle and eyebolt, lifting lug, tandem lift, centre of gravity, steel weight and hydrotest pressure. See [the roadmap](#roadmap).
+
+## Install
+
+```sh
+npm install fieldcalc
+```
+
+## Use
+
+```js
+import { pipeWeight, pipeSize, slingCapacity } from 'fieldcalc';
+
+const size = pipeSize('6', '40');               // { odMm: 168.3, wallMm: 7.11 }
+const pipe = pipeWeight({ ...size, lengthM: 6, quantity: 10 });
+pipe.values.massKgPerM;                          // 28.26
+pipe.steps;                                      // working, line by line
+
+const sling = slingCapacity({
+  sling: { type: 'chain-grade8', sizeMm: 13 },
+  hitch: { kind: 'two-leg', angleFromVerticalDeg: 45 },
+  loadT: 7,
+});
+sling.values.capacityT;                          // 7.42
+sling.values.ok;                                 // true
+sling.warnings;                                  // []
+```
+
+Bad input (negative sizes, NaN, a wall thicker than the pipe, an unknown chain size) throws an `InputError`. It never returns a silent wrong number.
+
+## How results are checked
+
+- Every formula and table names its source in the code and in [docs/](docs/).
+- Tests compare results with values published in the standards. For example, 6" Sch 40 = 28.26 kg/m (ASME B36.10M), and 20 mm 1770 IWRC rope MBF = 252 kN (EN 12385-4).
+- Run them yourself with `npm test`.
+
+Found a number that disagrees with a standard or a certificate? Please [open an issue](../../issues) with the reference. That is the most valuable contribution you can make.
+
+## Roadmap
+
+- **v0.1:** pipe weight, sling capacity, shackle and eyebolt, lifting lug, tandem lift, centre of gravity, steel weight, hydrotest pressure.
+- **Web app:** a free, offline-capable page for using the calculators on site.
+- **Later:** crane wind speed, pulling force, weld consumables, paint quantity, inch-dia, and a WordPress plugin.
+
+## Development
+
+```sh
+npm install
+npm run check   # type check + tests
+npm run build   # emits dist/
+```
+
+Requires Node 22.18 or newer, because tests run TypeScript directly.
+
+## Credits
+
+The calculators started as the engineering tools on [mecharyan.com/tools](https://mecharyan.com/tools/). They were released as open source with Mecharyan Engineering LLP's permission.
+
+## Licence
+
+[MIT](LICENSE)

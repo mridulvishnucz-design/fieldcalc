@@ -1,0 +1,26 @@
+{
+  "name": "fieldcalc",
+  "version": "0.0.0",
+  "description": "Tested, source-cited calculators for lifting, rigging and piping work: sling capacity, pipe weight and more.",
+  "type": "module",
+  "license": "MIT",
+  "keywords": ["engineering", "rigging", "lifting", "sling", "piping", "pipe-weight", "calculator", "construction", "oil-and-gas"],
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "default": "./dist/index.js"
+    }
+  },
+  "files": ["dist", "README.md", "LICENSE"],
+  "engines": { "node": ">=22.18" },
+  "scripts": {
+    "test": "node --test \"test/**/*.test.ts\"",
+    "typecheck": "tsc --noEmit",
+    "build": "tsc -p tsconfig.build.json",
+    "check": "npm run typecheck && npm test"
+  },
+  "devDependencies": {
+    "@types/node": "^24.0.0",
+    "typescript": "^5.9.0"
+  }
+}
