@@ -1,6 +1,9 @@
 # Changelog
 
-## Unreleased
+## 0.1.0 — 2026-12-20
+
+First release: eight calculators, each with tests against published or hand-checked values.
+
 - `steelWeight`: plate, flat, round and square bar, equal angle and rectangular hollow sections.
 - `hydrotestPressure`: ASME B31.3 hydrostatic test pressure, static head, hoop stress and yield check, pneumatic range.
 - `shackleEyebolt`: shackle size selection with side-load derating; shoulder and plain-shank eyebolt checks.
