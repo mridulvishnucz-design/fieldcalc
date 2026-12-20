@@ -13,16 +13,18 @@ There are no dependencies, and it runs in Node and in the browser.
 
 ## Calculators
 
-| Calculator | Function | Based on |
-|---|---|---|
-| Sling capacity (wire rope, grade 8 chain, webbing; all hitches) | [`slingCapacity`](docs/sling-capacity.md) | EN 12385-4, EN 13414-1, EN 818-4, EN 1492 |
-| Shackle size and eyebolt angle check | [`shackleEyebolt`](docs/shackle-eyebolt.md) | Manufacturer guidance, ASME B30.26 practice |
-| Lifting lug (pad-eye), preliminary | [`liftingLug`](docs/lifting-lug.md) | ASD allowables, AISC 360 / ASME BTH-1 style |
-| Tandem lift load share | [`tandemLift`](docs/tandem-lift.md) | Statics, common critical-lift practice |
-| Centre of gravity and lift-point split | [`centreOfGravity`](docs/centre-of-gravity.md) | Statics |
-| Pipe weight, volume and surface area | [`pipeWeight`](docs/pipe-weight.md) | ASME B36.10M / B36.19M dimensions |
-| Steel plate, bar and section weight | [`steelWeight`](docs/steel-weight.md) | Geometry and density |
-| Hydrotest and pneumatic test pressure | [`hydrotestPressure`](docs/hydrotest-pressure.md) | ASME B31.3 para. 345.4.2 / 345.5.4 |
+Want to use them without code? Each calculator runs free in the browser at [mecharyan.com/tools](https://mecharyan.com/tools/), along with many more.
+
+| Calculator | Function | Based on | Try it |
+|---|---|---|---|
+| Sling capacity (wire rope, grade 8 chain, webbing; all hitches) | [`slingCapacity`](docs/sling-capacity.md) | EN 12385-4, EN 13414-1, EN 818-4, EN 1492 | [online](https://mecharyan.com/tools/rigging/sling-capacity-calculator/) |
+| Shackle size and eyebolt angle check | [`shackleEyebolt`](docs/shackle-eyebolt.md) | Manufacturer guidance, ASME B30.26 practice | [online](https://mecharyan.com/tools/rigging/shackle-eyebolt-calculator/) |
+| Lifting lug (pad-eye), preliminary | [`liftingLug`](docs/lifting-lug.md) | ASD allowables, AISC 360 / ASME BTH-1 style | [online](https://mecharyan.com/tools/rigging/lifting-lug-calculator/) |
+| Tandem lift load share | [`tandemLift`](docs/tandem-lift.md) | Statics, common critical-lift practice | [online](https://mecharyan.com/tools/rigging/tandem-lift-calculator/) |
+| Centre of gravity and lift-point split | [`centreOfGravity`](docs/centre-of-gravity.md) | Statics | [online](https://mecharyan.com/tools/rigging/centre-of-gravity-calculator/) |
+| Pipe weight, volume and surface area | [`pipeWeight`](docs/pipe-weight.md) | ASME B36.10M / B36.19M dimensions | [online](https://mecharyan.com/tools/piping/pipe-weight-calculator/) |
+| Steel plate, bar and section weight | [`steelWeight`](docs/steel-weight.md) | Geometry and density | [online](https://mecharyan.com/tools/structural/steel-weight-calculator/) |
+| Hydrotest and pneumatic test pressure | [`hydrotestPressure`](docs/hydrotest-pressure.md) | ASME B31.3 para. 345.4.2 / 345.5.4 | [online](https://mecharyan.com/tools/oil-gas/hydrotest-pressure-calculator/) |
 
 ## Install
 
@@ -73,7 +75,6 @@ Found a number that disagrees with a standard or a certificate? Please [open an 
 ## Roadmap
 
 - **v0.1:** the eight calculators above.
-- **Web app:** a free, offline-capable page for using the calculators on site.
 - **Later:** crane wind speed, pulling force, weld consumables, paint quantity, inch-dia, and a WordPress plugin.
 
 ## Development
