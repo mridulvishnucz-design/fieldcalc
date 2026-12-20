@@ -1,6 +1,6 @@
 {
   "name": "fieldcalc",
-  "version": "0.1.0",
+  "version": "0.2.0",
   "description": "Tested, source-cited calculators for lifting, rigging and piping work: sling capacity, pipe weight and more.",
   "type": "module",
   "license": "MIT",
