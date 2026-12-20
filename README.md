@@ -1,5 +1,7 @@
 # fieldcalc
 
+[![CI](https://github.com/mridulvishnucz-design/fieldcalc/actions/workflows/ci.yml/badge.svg)](https://github.com/mridulvishnucz-design/fieldcalc/actions/workflows/ci.yml) [![Release](https://img.shields.io/github/v/release/mridulvishnucz-design/fieldcalc)](https://github.com/mridulvishnucz-design/fieldcalc/releases) [![License: MIT](https://img.shields.io/badge/license-MIT-blue)](LICENSE)
+
 Tested, source-cited calculators for lifting, rigging and piping work.
 
 Every calculator is a plain function. It takes inputs with units in their names, and returns three things:

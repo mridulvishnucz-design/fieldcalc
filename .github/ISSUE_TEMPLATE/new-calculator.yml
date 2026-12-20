@@ -1,0 +1,22 @@
+name: New calculator
+description: Suggest a calculator for lifting, rigging, piping or fabrication work.
+labels: [enhancement]
+body:
+  - type: input
+    id: name
+    attributes:
+      label: Calculator
+      placeholder: Sling length and angle
+    validations:
+      required: true
+  - type: textarea
+    id: why
+    attributes:
+      label: Who uses it and when
+    validations:
+      required: true
+  - type: textarea
+    id: method
+    attributes:
+      label: Formula and source
+      description: The standard, handbook or method it should follow.

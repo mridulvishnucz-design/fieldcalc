@@ -1,0 +1,37 @@
+name: Wrong or unsafe result
+description: A number disagrees with a standard, a certificate or a hand calculation.
+labels: [bug]
+body:
+  - type: input
+    id: calculator
+    attributes:
+      label: Calculator
+      placeholder: slingCapacity
+    validations:
+      required: true
+  - type: textarea
+    id: inputs
+    attributes:
+      label: Inputs you used
+      render: js
+    validations:
+      required: true
+  - type: textarea
+    id: result
+    attributes:
+      label: What fieldcalc gave and what you expected
+    validations:
+      required: true
+  - type: input
+    id: reference
+    attributes:
+      label: Reference
+      description: Standard and clause or table, handbook page, or certificate.
+    validations:
+      required: true
+  - type: checkboxes
+    id: safety
+    attributes:
+      label: Safety
+      options:
+        - label: This could make a lift or design unsafe
