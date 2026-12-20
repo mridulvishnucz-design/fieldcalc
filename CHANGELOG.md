@@ -1,9 +1,12 @@
 # Changelog
 
-## Unreleased
+## 0.2.0 — 2026-12-21
 
 ### Added
-- `slingLength`: solve sling leg length, angle or headroom for 2- and 4-leg bridles, with tension per leg.
+- `slingLength`: solve sling leg length, angle or headroom for 2- and 4-leg bridles, with tension per leg. A rigid 4-leg bridle counts 2 load-bearing legs unless equalised.
+
+### Project
+- Issue and pull request templates, README badges, and a link from each calculator to its free online version.
 
 ## 0.1.0 — 2026-12-20
 

@@ -34,7 +34,7 @@ Want to use them without code? Each calculator runs free in the browser at [mech
 Install a release straight from GitHub:
 
 ```sh
-npm install https://github.com/mridulvishnucz-design/fieldcalc/releases/download/v0.1.0/fieldcalc-0.1.0.tgz
+npm install https://github.com/mridulvishnucz-design/fieldcalc/releases/download/v0.2.0/fieldcalc-0.2.0.tgz
 ```
 
 Or track the latest code on `main`:
@@ -77,8 +77,10 @@ Found a number that disagrees with a standard or a certificate? Please [open an 
 
 ## Roadmap
 
-- **v0.1:** the eight calculators above.
-- **Later:** crane wind speed, pulling force, weld consumables, paint quantity, inch-dia, and a WordPress plugin.
+- **v0.1:** eight calculators.
+- **v0.2:** adds sling length and angle.
+- **Next:** weld heat input, crane wind speed, pipe wall thickness and lifting beam ([open issues](https://github.com/mridulvishnucz-design/fieldcalc/issues)).
+- **Later:** pulling force, weld consumables, paint quantity, inch-dia, and a WordPress plugin.
 
 ## Development
 
