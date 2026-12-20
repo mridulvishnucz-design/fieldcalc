@@ -22,6 +22,7 @@ Want to use them without code? Each calculator runs free in the browser at [mech
 | Sling capacity (wire rope, grade 8 chain, webbing; all hitches) | [`slingCapacity`](docs/sling-capacity.md) | EN 12385-4, EN 13414-1, EN 818-4, EN 1492 | [online](https://mecharyan.com/tools/rigging/sling-capacity-calculator/) |
 | Shackle size and eyebolt angle check | [`shackleEyebolt`](docs/shackle-eyebolt.md) | Manufacturer guidance, ASME B30.26 practice | [online](https://mecharyan.com/tools/rigging/shackle-eyebolt-calculator/) |
 | Lifting lug (pad-eye), preliminary | [`liftingLug`](docs/lifting-lug.md) | ASD allowables, AISC 360 / ASME BTH-1 style | [online](https://mecharyan.com/tools/rigging/lifting-lug-calculator/) |
+| Sling length, angle and leg tension (2- and 4-leg bridles) | [`slingLength`](docs/sling-length.md) | Geometry, ASME B30.9 angle factor | [online](https://mecharyan.com/tools/rigging/sling-length-calculator/) |
 | Tandem lift load share | [`tandemLift`](docs/tandem-lift.md) | Statics, common critical-lift practice | [online](https://mecharyan.com/tools/rigging/tandem-lift-calculator/) |
 | Centre of gravity and lift-point split | [`centreOfGravity`](docs/centre-of-gravity.md) | Statics | [online](https://mecharyan.com/tools/rigging/centre-of-gravity-calculator/) |
 | Pipe weight, volume and surface area | [`pipeWeight`](docs/pipe-weight.md) | ASME B36.10M / B36.19M dimensions | [online](https://mecharyan.com/tools/piping/pipe-weight-calculator/) |

@@ -1,5 +1,10 @@
 # Changelog
 
+## Unreleased
+
+### Added
+- `slingLength`: solve sling leg length, angle or headroom for 2- and 4-leg bridles, with tension per leg.
+
 ## 0.1.0 — 2026-12-20
 
 First release: eight calculators, each with tests against published or hand-checked values.
