@@ -26,9 +26,19 @@ There are no dependencies, and it runs in Node and in the browser.
 
 ## Install
 
+Install a release straight from GitHub:
+
 ```sh
-npm install fieldcalc
+npm install https://github.com/mridulvishnucz-design/fieldcalc/releases/download/v0.1.0/fieldcalc-0.1.0.tgz
 ```
+
+Or track the latest code on `main`:
+
+```sh
+npm install github:mridulvishnucz-design/fieldcalc
+```
+
+The package is not on the npm registry yet.
 
 ## Use
 
