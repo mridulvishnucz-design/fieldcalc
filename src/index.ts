@@ -34,4 +34,5 @@ export {
 } from './calculators/shackle-eyebolt.ts';
 export { centreOfGravity, type CentreOfGravityInput, type CentreOfGravityValues, type CogItem } from './calculators/centre-of-gravity.ts';
 export { tandemLift, type TandemLiftInput, type TandemLiftValues, type TandemCrane } from './calculators/tandem-lift.ts';
+export { slingLength, type SlingLengthInput, type SlingLengthValues, type SlingLengthSolve } from './calculators/sling-length.ts';
 export { liftingLug, type LiftingLugInput, type LiftingLugValues } from './calculators/lifting-lug.ts';
